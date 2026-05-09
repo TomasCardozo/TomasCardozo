@@ -8,7 +8,10 @@
 
 </div>
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi,+I'm+Tomas+Gabriel+Cardozo+👋;Full-Stack+Developer;" alt="Typing SVG" />
+<img 
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Hi,+I'm+Tomas+Gabriel+Cardozo+%F0%9F%91%8B;Full-Stack+Developer&amp;v=2" 
+  alt="Typing SVG" 
+/>
 </div>
 Full-Stack Developer focused mainly on backend development with Java, Spring Boot, REST APIs and SQL databases.
 
